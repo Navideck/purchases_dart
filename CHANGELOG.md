@@ -1,3 +1,6 @@
+## 2.3.0
+Bump purchases_flutter to 12.2.0
+
 ## 2.2.0
 * Add support for Virtual Currencies APIs (`getVirtualCurrencies`, `getCachedVirtualCurrencies`, `invalidateVirtualCurrenciesCache`)
 * Add virtual currency API support with response parsing, caching, and tests.
