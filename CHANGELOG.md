@@ -1,5 +1,9 @@
+## 2.3.1
+* Fix deprecations
+* Use SPM in example app
+
 ## 2.3.0
-Bump purchases_flutter to 12.2.0
+* Bump purchases_flutter to 12.2.0
 
 ## 2.2.0
 * Add support for Virtual Currencies APIs (`getVirtualCurrencies`, `getCachedVirtualCurrencies`, `invalidateVirtualCurrenciesCache`)
